@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brand – Home</title>
+  <meta name="description" content="Modern, responsive static website for Brand.">
+  <meta name="keywords" content="brand, landing page, responsive, tailwind css">
+  <link rel="icon" href="images/favicon.ico">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Custom CSS (optional) -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans antialiased text-gray-900">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow fixed w-full z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16">
+        <div class="flex-shrink-0 flex items-center">
+          <a href="index.html" class="text-xl font-bold text-indigo-600">Brand</a>
+        </div>
+        <div class="hidden md:flex md:items-center md:space-x-8">
+          <a href="#home" class="text-gray-600 hover:text-indigo-600">Home</a>
+          <a href="#features" class="text-gray-600 hover:text-indigo-600">Features</a>
+          <a href="#testimonials" class="text-gray-600 hover:text-indigo-600">Testimonials</a>
+          <a href="#cta" class="text-gray-600 hover:text-indigo-600">Contact</a>
+        </div>
+        <div class="flex items-center md:hidden">
+          <button id="mobile-menu-button" class="text-gray-600 hover:text-indigo-600 focus:outline-none">
+            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden hidden">
+      <div class="px-2 pt-2 pb-3 space-y-1">
+        <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-indigo-600">Home</a>
+        <a href="#features" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-indigo-600">Features</a>
+        <a href="#testimonials" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-indigo-600">Testimonials</a>
+        <a href="#cta" class="block px-3 py-2 rounded-md text-base font-medium text-gray-600 hover:text-indigo-600">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 py-20 text-center">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">Welcome to Brand</h1>
+      <p class="text-lg text-gray-600 mb-8">Your trusted partner for innovative solutions.</p>
+      <a href="#cta" class="inline-block bg-indigo-600 text-white px-6 py-3 rounded-md hover:bg-indigo-700 transition">
+        Get Started
+      </a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="bg-white py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Our Services</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Feature Card 1 -->
+        <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-lg transition">
+          <div class="flex items-center justify-center h-12 w-12 rounded-full bg-indigo-100 mb-4">
+            <svg class="h-6 w-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 12h6m2 0a2 2 0 100-4 2 2 0 000 4zm-8 0a2 2 0 100-4 2 2 0 000 4z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Feature One</h3>
+          <p class="text-gray-600">Brief description of the first feature highlighting its benefits.</p>
+        </div>
+        <!-- Feature Card 2 -->
+        <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-lg transition">
+          <div class="flex items-center justify-center h-12 w-12 rounded-full bg-indigo-100 mb-4">
+            <svg class="h-6 w-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M12 8v4l3 3"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Feature Two</h3>
+          <p class="text-gray-600">Brief description of the second feature with key advantages.</p>
+        </div>
+        <!-- Feature Card 3 -->
+        <div class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-lg transition">
+          <div class="flex items-center justify-center h-12 w-12 rounded-full bg-indigo-100 mb-4">
+            <svg class="h-6 w-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M5 13l4 4L19 7"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Feature Three</h3>
+          <p class="text-gray-600">Brief description of the third feature emphasizing its impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="bg-gray-50 py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">What Our Clients Say</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <blockquote class="bg-white p-6 rounded-lg shadow">
+          <p class="text-gray-800 italic">"Brand transformed our business with their innovative solutions."</p>
+          <footer class="mt-4 text-right text-gray-600">— Jane Doe, CEO of Acme Corp</footer>
+        </blockquote>
+        <blockquote class="bg-white p-6 rounded-lg shadow">
+          <p class="text-gray-800 italic">"Exceptional service and support throughout the project."</p>
+          <footer class="mt-4 text-right text-gray-600">— John Smith, Founder of StartupX</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Section -->
+  <section id="cta" class="bg-indigo-600 py-20">
+    <div class="max-w-2xl mx-auto text-center text-white px-4">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to start your journey?</h2>
+      <p class="mb-8">Contact us today and let’s build something great together.</p>
+      <a href="contact.html" class="inline-block bg-white text-indigo-600 px-6 py-3 rounded-md font-semibold hover:bg-gray-100 transition">
+        Contact Us
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-8">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+      <p class="text-sm">&copy; 2026 Brand. All rights reserved.</p>
+      <div class="flex space-x-4 mt-4 md:mt-0">
+        <a href="#" aria-label="Twitter" class="hover:text-white">
+          <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M23 3a10.9 10.9 0 01-3.14 1.53A4.48 4.48 0 0012.07 8v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="LinkedIn" class="hover:text-white">
+          <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-9h3v9zm-1.5-10.3c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm13.5 10.3h-3v-4.5c0-1.084-.022-2.479-1.511-2.479-1.511 0-1.744 1.179-1.744 2.398v4.581h-3v-9h2.881v1.233h.041c.401-.761 1.381-1.562 2.842-1.562 3.041 0 3.603 2.001 3.603 4.603v5.726z"/>
+          </svg>
+        </a>
+        <a href="#" aria-label="GitHub" class="hover:text-white">
+          <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.41 7.86 10.95.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.18.08 1.8 1.22 1.8 1.22 1.04 1.78 2.73 1.27 3.4.97.11-.75.41-1.27.74-1.56-2.55-.29-5.23-1.28-5.23-5.71 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.51.11-3.15 0 0 .98-.31 3.2 1.18a11.13 11.13 0 012.92-.39c.99.01 1.99.13 2.92.39 2.22-1.49 3.2-1.18 3.2-1.18.63 1.64.23 2.85.11 3.15.75.81 1.2 1.84 1.2 3.1 0 4.44-2.69 5.42-5.25 5.71.42.36.8 1.07.8 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.68.8.56C20.71 21.41 24 17.09 24 12c0-6.27-5.23-11.5-12-11.5z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/script.js" defer></script>
+  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
